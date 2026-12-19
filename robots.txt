@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chapmanwanda78.github.io/okx/sitemap.xml
